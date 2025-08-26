@@ -1,0 +1,1 @@
+docker compose run --rm  freqtrade download-data --pairs FLOKI/USDT:USDT --exchange okx --days 7 -t 5m 15m 1h

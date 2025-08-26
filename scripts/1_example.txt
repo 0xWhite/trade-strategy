@@ -1,0 +1,11 @@
+// 获取数据
+docker compose run --rm freqtrade download-data --pairs ETH/BTC --exchange binance --days 5 -t 1h
+
+docker compose run --rm  freqtrade download-data --pairs FLOKI/USDT:USDT --exchange okx --days 7 -t 5m 15m 1h
+
+// 回测
+
+docker compose run --rm freqtrade backtesting --config user_data/config.json --strategy SampleStrategy --timerange 20250824-20250825 -i 5m
+
+
+docker compose run --rm freqtrade backtesting --config user_data/config.json --strategy EMA12ShortStrategy --timerange 20250824-20250826 -i 15m 

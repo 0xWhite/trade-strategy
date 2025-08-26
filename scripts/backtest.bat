@@ -1,0 +1,1 @@
+docker compose run --rm freqtrade backtesting --config user_data/config.json --strategy EMA12ShortStrategy --timerange 20250824- -i 15m
